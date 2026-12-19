@@ -1,6 +1,6 @@
 # Sanjay P N
 
-I’m an engineer by profession, curious by nature, and someone who enjoys understanding how things work — especially the ideas, decisions, and people behind them.
+I’m an engineer by profession, curious by nature, and someone who enjoys understanding how things work, especially the ideas, decisions, and people behind them.
 
 I’m interested in the space where technology meets real-world problems. I enjoy exploring unfamiliar ideas, questioning conventional approaches, and figuring out how seemingly complex things can be made simpler and more useful.
 
