@@ -6,8 +6,6 @@ I’m interested in the space where technology meets real-world problems. I enjo
 
 I don't believe in learning just to keep up. I believe in staying curious enough to keep discovering what's possible.
 
----
-
 ### INTERESTS
 
 Applied AI, product thinking, engineering, entrepreneurship, human behaviour, technology and its impact on businesses and everyday life.
